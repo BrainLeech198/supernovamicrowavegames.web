@@ -3,6 +3,7 @@ export interface GameProject {
   subtitle?: string;
   status: string;
   description?: string;
+  tags?: string[];
   logo?: string;
   image?: string;
   imageAlt?: string;
@@ -22,6 +23,7 @@ export const games: GameProject[] = [
     subtitle: "上岸休假",
     status: "开发中",
     description: "以海岛为舞台的开放世界休闲游戏。",
+    tags: ["开放世界", "休闲", "海岛"],
     logo: "game-art/shoreleave-icon.png",
     image: "game-art/shoreleave.webp",
     imageAlt: "Shoreleave 的海岛日落视觉概念图，不是游戏实机画面",

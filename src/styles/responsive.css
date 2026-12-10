@@ -7,8 +7,29 @@
   .hero__copy { width: min(72%, 650px); }
 
   .game-row--illustrated {
-    grid-template-columns: minmax(190px, 0.78fr) minmax(0, 1fr) auto;
-    gap: 22px;
+    grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
+  }
+
+  .game-row--illustrated .game-row__art {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    min-height: 100%;
+  }
+
+  .game-row--illustrated .game-row__content {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .game-row--illustrated .game-row__aside {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px 24px;
+    border-top: 1px solid rgb(255 247 236 / 16%);
+    border-left: 0;
   }
 
   .game-row__title h3 { font-size: clamp(36px, 5.4vw, 58px); }
@@ -98,6 +119,32 @@
 
   .game-row__art { aspect-ratio: 16 / 9; }
 
+  .game-row--illustrated {
+    gap: 0;
+    padding: 0;
+  }
+
+  .game-row--illustrated .game-row__art {
+    grid-column: 1;
+    grid-row: auto;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .game-row--illustrated .game-row__content {
+    grid-column: 1;
+    grid-row: auto;
+    padding: 22px 20px 18px;
+  }
+
+  .game-row--illustrated .game-row__aside {
+    grid-column: 1;
+    grid-row: auto;
+    padding: 16px 20px 20px;
+    border-top: 1px solid rgb(255 247 236 / 16%);
+  }
+
   .game-row__logo { width: 56px; }
 
   .game-row__title h3,
@@ -173,6 +220,18 @@
 
   .hero h1 span { font-size: 20px; }
 
+  .game-row--illustrated .game-row__title { gap: 12px; }
+
+  .game-row--illustrated .game-row__logo { width: 44px; }
+
+  .game-row--illustrated .game-row__title h3 { font-size: 30px; }
+
+  .game-row--illustrated .game-row__subtitle { font-size: 18px; }
+
+  .game-row--illustrated .game-row__content { padding-inline: 16px; }
+
+  .game-row--illustrated .game-row__aside { padding-inline: 16px; }
+
   .member-list__links { gap: 12px; }
 
   .site-footer__links { width: 100%; margin-left: 0; }
@@ -196,6 +255,12 @@
   }
 
   .studio__mascot-button { transform: none !important; }
+
+  .game-row--linked:hover { transform: none; }
+
+  .game-row--linked:hover .game-row__image { transform: none; }
+
+  .game-row__art::after { transform: scaleX(1); }
 
   .studio__mascot-button[data-action="walk"] .studio__mascot,
   .studio__mascot-button[data-pose="walk"] .studio__mascot { background-position: 100% 0; }

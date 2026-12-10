@@ -41,11 +41,18 @@ const { game } = Astro.props;
       </div>
     </div>
     {game.description && <p class="game-row__description">{game.description}</p>}
+    {game.tags?.length ? (
+      <ul class="game-row__tags" aria-label="游戏类型">
+        {game.tags.map((tag) => <li>{tag}</li>)}
+      </ul>
+    ) : null}
   </div>
   <div class="game-row__aside">
     <p class="game-row__status"><span aria-hidden="true"></span>{game.status}</p>
     {game.website && (
-      <a class="game-row__link" href={game.website} aria-label={`前往 ${game.title} 官网`}>访问官网</a>
+      <a class="game-row__link" href={game.website} aria-label={`前往 ${game.title} 游戏官网`}>
+        访问官网<span aria-hidden="true">↗</span>
+      </a>
     )}
   </div>
 </article>
