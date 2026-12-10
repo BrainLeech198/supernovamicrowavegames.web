@@ -1,21 +1,21 @@
-# Supernova Microwave Games
+# 超新星微波（Supernova Microwave Games）
 
-An independent game studio creating original games and creative projects.
+超新星微波是一家独立游戏工作室，正在开发原创游戏。
 
-[Visit the official website](https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/) · [Explore Shoreleave](https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/shoreleave/)
+[访问工作室官网](https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/) · [了解《上岸休假》](https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/shoreleave/)
 
-## Games
+## 游戏作品
 
-### Shoreleave — 上岸休假
+### 《上岸休假》 Shoreleave
 
-A modern island open-world leisure game in development. The current public build includes the main menu and a local trip-preparation screen; playable island gameplay and save support are still in development.
+一款以现代海岛为背景的开放世界休闲游戏，目前正在开发中。
 
-[Visit the Shoreleave game page](https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/shoreleave/)
+[访问《上岸休假》游戏页面](https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/shoreleave/)
 
-See the official website for the studio and its other current projects.
+更多工作室介绍与项目近况，请访问官网。
 
-## About this repository
+## 关于本仓库
 
-This repository hosts the official studio website. Website code is licensed under MIT. Studio logos, brand materials, and game assets have separate rights; see [LICENSE](LICENSE) and [ASSET_LICENSES.md](ASSET_LICENSES.md).
+本仓库提供工作室官网。网站程序代码采用 MIT 许可证；工作室标识、品牌素材和游戏素材适用各自的权利说明，不包含在 MIT 授权范围内，详见 [LICENSE](LICENSE) 与 [ASSET_LICENSES.md](ASSET_LICENSES.md)。
 
-For website maintenance notes, see [DEVELOPMENT.md](DEVELOPMENT.md).
+网站维护说明见 [DEVELOPMENT.md](DEVELOPMENT.md)。
