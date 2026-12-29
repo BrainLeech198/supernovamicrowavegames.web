@@ -19,6 +19,14 @@ export interface StudioMember {
 
 export const games: GameProject[] = [
   {
+    title: "Vertex World",
+    subtitle: "本地单人角色扮演",
+    status: "开发中",
+    description: "创建世界，扮演或导演多角色演出，从同一段故事试出不同分支。",
+    tags: ["角色扮演", "剧情分支", "Windows"],
+    website: "https://brainleech198.github.io/supernovamicrowavegames.web/vertex-world/",
+  },
+  {
     title: "Shoreleave",
     subtitle: "上岸休假",
     status: "开发中",
