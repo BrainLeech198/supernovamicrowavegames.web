@@ -2,7 +2,7 @@
 
 超新星微波是一家独立游戏工作室，正在开发原创游戏。
 
-[访问工作室官网](https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/) · [了解《上岸休假》](https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/shoreleave/)
+[访问工作室官网](https://brainleech198.github.io/supernovamicrowavegames.web/) · [了解《上岸休假》](https://brainleech198.github.io/supernovamicrowavegames.web/shoreleave/)
 
 ## 游戏作品
 
@@ -10,7 +10,7 @@
 
 一款以现代海岛为背景的开放世界休闲游戏，目前正在开发中。
 
-[访问《上岸休假》游戏页面](https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/shoreleave/)
+[访问《上岸休假》游戏页面](https://brainleech198.github.io/supernovamicrowavegames.web/shoreleave/)
 
 更多工作室介绍与项目近况，请访问官网。
 

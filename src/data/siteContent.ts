@@ -27,7 +27,7 @@ export const games: GameProject[] = [
     logo: "game-art/shoreleave-icon.png",
     image: "game-art/shoreleave.webp",
     imageAlt: "Shoreleave 的海岛日落视觉概念图，不是游戏实机画面",
-    website: "https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/shoreleave/",
+    website: "https://brainleech198.github.io/supernovamicrowavegames.web/shoreleave/",
   },
   {
     title: "Tomeisle Bay",

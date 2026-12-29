@@ -38,7 +38,7 @@
 - `src/styles/tokens.css`：品牌色、全局重置、键盘焦点和通用内容宽度。
 - `src/styles/site-header.css`、`hero.css`、`studio.css`、`games.css`、`members.css`、`site-footer.css`：各页面区块的基础样式。
 - `src/styles/responsive.css`：平板/手机断点与减少动态效果规则，最后加载以覆盖区块基础样式。
-- `public/game-art/shoreleave.webp`：由 `project/Shoreleave/asset/ui/tscn/menu/background.png` 转换的官网展示图，供横幅和缩略图共用。
+- `public/game-art/shoreleave.webp`：由 `project/shoreleave/asset/ui/tscn/menu/background.png` 转换的官网展示图，供横幅和缩略图共用。
 - `public/branding/supernova-microwave-mascot-sprites.png`：透明背景 3×2 吉祥物动作表，供待机、走路和表情动画使用。
 - `.github/workflows/deploy.yml`：`main` 更新时构建 Astro 并部署 Pages。
 
@@ -52,7 +52,7 @@
 - `src/utils/shoreleavePath.ts`：在 Astro `base` 之后追加 `shoreleave/` 前缀。
 - `public/shoreleave/`：子页面图片、图标与独立的素材许可说明，构建时原样复制到 `dist/shoreleave/`。
 
-本地预览地址为 `http://127.0.0.1:4321/SupernovaMicrowaveGames.WebSite/shoreleave/`。游戏内容与素材的许可边界见 [`public/shoreleave/ASSET_LICENSES.md`](public/shoreleave/ASSET_LICENSES.md)。
+本地预览地址为 `http://127.0.0.1:4321/supernovamicrowavegames.web/shoreleave/`。游戏内容与素材的许可边界见 [`public/shoreleave/ASSET_LICENSES.md`](public/shoreleave/ASSET_LICENSES.md)。
 
 ## 修改入口速查
 
@@ -85,7 +85,7 @@ npm install
 npm run dev
 ```
 
-默认访问 `http://127.0.0.1:4321/SupernovaMicrowaveGames.WebSite/`。检查与构建命令：
+默认访问 `http://127.0.0.1:4321/supernovamicrowavegames.web/`。检查与构建命令：
 
 ```powershell
 npm run check
@@ -99,7 +99,7 @@ GitHub 仓库 **Settings → Pages → Build and deployment → Source** 应选�
 
 官网地址：
 
-`https://brainleech198.github.io/SupernovaMicrowaveGames.WebSite/`
+`https://brainleech198.github.io/supernovamicrowavegames.web/`
 
 ## 内容边界
 

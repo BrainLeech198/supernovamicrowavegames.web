@@ -2,10 +2,12 @@
 
 > **Owner**：用户（工作室所有者）  
 > **状态**：维护中  
-> **适用范围**：`SupernovaMicrowaveGames.Website` 官网仓库  
+> **适用范围**：`supernovamicrowavegames.web` 官网仓库
 > **最后评审**：2026-11-23
 
 ## 未发布
+
+- 官网 Pages 路径更新为 /supernovamicrowavegames.web/，同步页面和资源链接。
 
 - 将 Shoreleave 作品介绍改为 Steam 风格信息卡，增加类型标签、整卡官网入口和窄屏适配。
 - 将仓库首页介绍改为中文，突出工作室与《上岸休假》游戏页面。
