@@ -1,10 +1,8 @@
-export interface GameProject {
+export interface StudioProject {
   title: string;
   subtitle?: string;
   status: string;
   description?: string;
-  tags?: string[];
-  logo?: string;
   image?: string;
   imageAlt?: string;
   website?: string;
@@ -17,32 +15,31 @@ export interface StudioMember {
   gitee: string;
 }
 
-export const games: GameProject[] = [
+export const featuredProject = {
+  title: "Shoreleave",
+  subtitle: "上岸休假",
+  status: "开发中",
+  image: "game-art/shoreleave.webp",
+  imageAlt: "Shoreleave 的海岛日落概念图，非游戏实机画面",
+  website: "shoreleave/",
+} satisfies StudioProject;
+
+export const projects: StudioProject[] = [
   {
     title: "Vertex World",
-    subtitle: "本地单人角色扮演",
-    status: "开发中",
-    description: "创建世界，扮演或导演多角色演出，从同一段故事试出不同分支。",
-    tags: ["角色扮演", "剧情分支", "Windows"],
-    website: "https://brainleech198.github.io/supernovamicrowavegames.web/vertex-world/",
-  },
-  {
-    title: "Shoreleave",
-    subtitle: "上岸休假",
-    status: "开发中",
-    description: "以海岛为舞台的开放世界休闲游戏。",
-    tags: ["开放世界", "休闲", "海岛"],
-    logo: "game-art/shoreleave-icon.png",
-    image: "game-art/shoreleave.webp",
-    imageAlt: "Shoreleave 的海岛日落视觉概念图，不是游戏实机画面",
-    website: "https://brainleech198.github.io/supernovamicrowavegames.web/shoreleave/",
+    subtitle: "一个人，演出一整个世界。",
+    status: "Windows 版开发中",
+    image: "vertex-world/game.png",
+    imageAlt: "Vertex World 的角色与剧情界面",
+    website: "vertex-world/",
   },
   {
     title: "Tomeisle Bay",
-    status: "开发中",
+    subtitle: "跨平台视觉小说创作工具",
+    status: "产品构想",
+    description: "计划支持剧情编辑、预览和运行，具体功能仍在讨论中。",
   },
 ];
-
 export const members: StudioMember[] = [
   {
     name: "BrainLeech198",

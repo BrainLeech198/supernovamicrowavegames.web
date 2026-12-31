@@ -1,24 +1,15 @@
 ---
 import { withBasePath } from "../utils/sitePath";
+import { featuredProject } from "../data/siteContent";
 ---
 
 <section class="hero" id="top" aria-labelledby="hero-title">
-  <img
-    class="hero__image"
-    src={withBasePath("game-art/shoreleave.webp")}
-    alt="Shoreleave 游戏中的日落海岛景色"
-    width="2560"
-    height="1440"
-    fetchpriority="high"
-  />
-  <div class="hero__scrim" aria-hidden="true"></div>
-  <div class="hero__inner section-shell">
-    <div class="hero__copy">
-      <p class="hero__eyebrow"><span aria-hidden="true"></span>正在开发</p>
-      <h1 id="hero-title">Shoreleave <span>上岸休假</span></h1>
-      <p class="hero__description">以海岛为舞台的开放世界休闲游戏。</p>
-      <a class="button button--primary" href={withBasePath("shoreleave/")}>进入 Shoreleave 官网</a>
-    </div>
+  <img src={withBasePath(featuredProject.image)} alt={featuredProject.imageAlt} width="2560" height="1440" fetchpriority="high" />
+  <div>
+    <h1 id="hero-title">{featuredProject.title}</h1>
+    <p>{featuredProject.subtitle}，在岛上慢慢过一天。</p>
+    <a class="action" href={withBasePath(featuredProject.website)}>了解更多</a>
+    <a class="secondary" href={withBasePath(featuredProject.website + "#download")}>下载开发版 <span aria-hidden="true">›</span></a>
   </div>
-  <div class="hero__edge" aria-hidden="true"></div>
+  <small>海岛概念图</small>
 </section>

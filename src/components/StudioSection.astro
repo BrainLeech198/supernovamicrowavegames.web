@@ -4,17 +4,11 @@ import { withBasePath } from "../utils/sitePath";
 
 <section class="studio section-shell" id="studio" aria-labelledby="studio-title">
   <div class="studio__story">
-    <img
-      class="studio__wordmark"
-      src={withBasePath("branding/supernova-microwave-wordmark-zh.png")}
-      alt=""
-      width="2172"
-      height="724"
-      loading="lazy"
-    />
     <div class="studio__copy">
-      <h2 id="studio-title">欢迎来到超新星微波</h2>
-      <p>超新星微波（Supernova Microwave Games）是一家独立游戏工作室，正在开发 Shoreleave 与 Tomeisle Bay 两款原创游戏。</p>
+      <h2 id="studio-title">
+        <img src={withBasePath("branding/supernova-microwave-wordmark-zh.svg")} alt="关于超新星微波" width="300" height="83" loading="lazy" />
+      </h2>
+      <p>在 Vertex World 里，一次敲门能让故事走向不同的结局。在《上岸休假》里，我们想让玩家自己安排海岛上的一天。两款游戏都还在开发中。</p>
     </div>
   </div>
   <div class="studio__visual">
@@ -65,7 +59,7 @@ import { withBasePath } from "../utils/sitePath";
     }, 1200);
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      mascotImage.dataset.pose = action.name;
+      mascotButton.dataset.pose = action.name;
     }
   }
 

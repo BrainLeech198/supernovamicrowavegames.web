@@ -6,7 +6,11 @@
 > **最后评审**：2026-11-23
 
 ## 未发布
-
+- 采用 Shoreleave 产品主视觉与简洁导航重构工作室首页和两款游戏官网，适配桌面与手机。
+- 新增三款 SVG 矢量品牌标识，保留现有位图及吉祥物动画素材。
+- 将 Shoreleave 官网迁入 Astro 路由，保留平台下载、开发进度与游戏截图。
+- Vertex World 官网改用雨夜主视觉和剧情介绍，工作室项目页补齐 Vertex World 与 Tomeisle Bay。
+- 修正官网资源许可说明、网站维护文档和仓库首页项目介绍。
 - 官网 Pages 路径更新为 /supernovamicrowavegames.web/，同步页面和资源链接。
 
 - 将 Shoreleave 作品介绍改为 Steam 风格信息卡，增加类型标签、整卡官网入口和窄屏适配。

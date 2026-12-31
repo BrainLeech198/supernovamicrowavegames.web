@@ -6,19 +6,22 @@ import GamesSection from "../components/GamesSection.astro";
 import MembersSection from "../components/MembersSection.astro";
 import StudioSection from "../components/StudioSection.astro";
 import SiteFooter from "../components/SiteFooter.astro";
-import { games, members } from "../data/siteContent";
+import { projects, members } from "../data/siteContent";
 ---
 
 <SiteLayout
   title="超新星微波 — Supernova Microwave Games"
-  description="超新星微波（Supernova Microwave Games）是一家独立游戏工作室，目前正在开发 Shoreleave 与 Tomeisle Bay。"
+  description="超新星微波是一家独立游戏工作室，正在开发 Vertex World 和海岛游戏 Shoreleave，并构想跨平台视觉小说创作工具 Tomeisle Bay。"
 >
   <a class="skip-link" href="#main">跳到主要内容</a>
   <SiteHeader />
   <main id="main" tabindex="-1">
-    <HeroSection />
+    <div id="games">
+      <HeroSection />
+
+      <GamesSection projects={projects} />
+    </div>
     <StudioSection />
-    <GamesSection games={games} />
     <MembersSection members={members} />
   </main>
   <SiteFooter />

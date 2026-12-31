@@ -7,9 +7,9 @@
   grid-template-columns: minmax(0, 1.08fr) minmax(270px, 0.92fr);
   align-items: center;
   gap: clamp(28px, 5vw, 76px);
-  margin-top: clamp(44px, 6vw, 78px);
+
   padding-block: clamp(38px, 5vw, 64px);
-  border-top: 1px solid var(--line);
+
   border-bottom: 1px solid var(--line);
 }
 
@@ -20,18 +20,10 @@
   gap: clamp(18px, 2.5vw, 32px);
 }
 
-.studio__wordmark {
-  display: block;
-  width: min(100%, 460px);
+.studio__copy img {
   height: auto;
+  width: min(80%, 300px);
 }
-
-.studio__copy {
-  max-width: 740px;
-  padding-left: clamp(18px, 2.8vw, 38px);
-  border-left: 5px solid var(--accent);
-}
-
 .studio__copy h2 {
   margin: 0 0 13px;
   font-size: clamp(28px, 3.5vw, 46px);
@@ -59,37 +51,10 @@
   isolation: isolate;
 }
 
-.studio__visual::before,
-.studio__visual::after {
-  position: absolute;
-  z-index: -1;
-  content: "";
-  pointer-events: none;
-}
-
-.studio__visual::before {
-  top: 9%;
-  left: 17%;
-  width: 66%;
-  aspect-ratio: 1;
-  border: 1px solid rgba(8, 16, 40, 0.22);
-  border-radius: 50%;
-}
-
-.studio__visual::after {
-  right: 1%;
-  bottom: 17%;
-  left: 2%;
-  height: 8%;
-  background: var(--brand-orange);
-  clip-path: polygon(9% 0, 100% 22%, 91% 100%, 0 70%);
-  transform: rotate(-3deg);
-}
-
 .studio__mascot-button {
   position: relative;
   display: block;
-  width: min(100%, 360px);
+  width: min(100%, 260px);
   grid-row: 1;
   padding: 0;
   border: 0;
@@ -111,38 +76,76 @@
 }
 
 @keyframes mascot-blink {
-  0%, 38%, 42%, 78%, 82%, 100% { background-position: 0 0; }
-  40%, 80% { background-position: 50% 0; }
+  0%,
+  38%,
+  42%,
+  78%,
+  82%,
+  100% {
+    background-position: 0 0;
+  }
+  40%,
+  80% {
+    background-position: 50% 0;
+  }
 }
 
 @keyframes mascot-idle-route {
-  0%, 100% { transform: translateX(-10px) rotate(-1deg); }
-  50% { transform: translateX(10px) rotate(1deg); }
+  0%,
+  100% {
+    transform: translateX(-10px) rotate(-1deg);
+  }
+  50% {
+    transform: translateX(10px) rotate(1deg);
+  }
 }
 
 @keyframes mascot-walk-steps {
-  0%, 100% { background-position: 100% 0; }
-  50% { background-position: 0 100%; }
+  0%,
+  100% {
+    background-position: 100% 0;
+  }
+  50% {
+    background-position: 0 100%;
+  }
 }
 
 @keyframes mascot-walk-bounce {
-  0%, 100% { transform: translateY(0) rotate(-2deg) scaleY(0.97); }
-  50% { transform: translateY(-5px) rotate(2deg) scaleY(1.03); }
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg) scaleY(0.97);
+  }
+  50% {
+    transform: translateY(-5px) rotate(2deg) scaleY(1.03);
+  }
 }
 
 @keyframes mascot-walk-journey {
-  0%, 100% { transform: translateX(-34px); }
-  50% { transform: translateX(34px); }
+  0%,
+  100% {
+    transform: translateX(-34px);
+  }
+  50% {
+    transform: translateX(34px);
+  }
 }
 
 @keyframes mascot-surprise {
-  from { transform: scale(0.92); }
-  to { transform: scale(1.08); }
+  from {
+    transform: scale(0.92);
+  }
+  to {
+    transform: scale(1.08);
+  }
 }
 
 @keyframes mascot-celebrate {
-  from { transform: rotate(-5deg) translateY(0); }
-  to { transform: rotate(5deg) translateY(-5px); }
+  from {
+    transform: rotate(-5deg) translateY(0);
+  }
+  to {
+    transform: rotate(5deg) translateY(-5px);
+  }
 }
 
 .studio__mascot-button[data-action="walk"] {
@@ -150,7 +153,9 @@
 }
 
 .studio__mascot-button[data-action="walk"] .studio__mascot {
-  animation: mascot-walk-steps 0.32s steps(1, end) infinite, mascot-walk-bounce 0.64s ease-in-out infinite;
+  animation:
+    mascot-walk-steps 0.32s steps(1, end) infinite,
+    mascot-walk-bounce 0.64s ease-in-out infinite;
 }
 
 .studio__mascot-button[data-action="surprised"] .studio__mascot,
@@ -167,10 +172,13 @@
 
 .studio__mascot-button:hover .studio__mascot,
 .studio__mascot-button:focus-visible .studio__mascot {
-  filter: drop-shadow(0 0 3px var(--accent)) drop-shadow(0 0 8px rgba(248, 64, 16, 0.42));
+  filter: drop-shadow(0 0 3px var(--accent))
+    drop-shadow(0 0 8px rgba(248, 64, 16, 0.42));
 }
 
-.studio__mascot-button:focus-visible { outline: none; }
+.studio__mascot-button:focus-visible {
+  outline: none;
+}
 
 .studio__reaction {
   position: absolute;
@@ -183,7 +191,9 @@
   font-weight: 800;
   opacity: 0;
   transform: translateY(6px);
-  transition: opacity 160ms ease, transform 160ms ease;
+  transition:
+    opacity 160ms ease,
+    transform 160ms ease;
   pointer-events: none;
 }
 

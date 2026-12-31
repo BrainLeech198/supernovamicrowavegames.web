@@ -16,7 +16,10 @@ const { members } = Astro.props;
     <ul class="member-list">
       {members.map((member) => (
         <li class="member-list__item">
-          <img class="member-list__mark" src={member.avatar} alt={`${member.name} 的 GitHub 头像`} width="256" height="256" loading="lazy" />
+          <span class="member-list__mark" aria-hidden="true">
+            {member.name.slice(0, 1)}
+            <img src={member.avatar} alt="" width="64" height="64" loading="lazy" />
+          </span>
           <span class="member-list__name">{member.name}</span>
           <nav class="member-list__links" aria-label={`${member.name} 的个人主页`}>
             <a href={member.github} target="_blank" rel="noreferrer">GitHub</a>
@@ -27,3 +30,11 @@ const { members } = Astro.props;
     </ul>
   </div>
 </section>
+
+<script>
+  for (const avatar of document.querySelectorAll<HTMLImageElement>(".member-list__mark img")) {
+    const showInitial = () => avatar.hidden = true;
+    avatar.addEventListener("error", showInitial, { once: true });
+    if (avatar.complete && !avatar.naturalWidth) showInitial();
+  }
+</script>

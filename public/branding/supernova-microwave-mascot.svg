@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330">
+<title>超新星微波 · 手柄吉祥物</title>
+<g stroke="#101e39" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="#fff1d7">
+<path stroke-width="22" fill="none" d="M140 234q-1 48-42 58m111-65q0 48 33 58M271 177q64-5 74-75"/>
+<path fill="#101e39" d="M111 275q-40-3-45 27l66 1 1-22zm111 3 7 23 63-9q-12-28-47-20z"/>
+<g transform="rotate(-6 166 160)">
+<path fill="#f8bb79" d="M46 106 97 76v170l-51-20z"/>
+<rect x="90" y="76" width="205" height="170" rx="24"/>
+<rect x="111" y="97" width="131" height="126" rx="21" fill="#ff592a"/>
+<path fill="none" d="M133 156q13-24 25 0m37 0q13-24 25 0M261 108h15m-15 21h15M63 123v20"/>
+<path fill="#101e39" d="M160 178h33q-15 36-33 0"/>
+<circle cx="268" cy="199" r="12" fill="#7fd7ce" stroke-width="7"/>
+</g>
+<path stroke-width="20" fill="none" d="M63 177q-77 30 7 55"/>
+<path fill="#ff592a" stroke-width="9" d="M304 106q0-57 19-61l42-8q18-2 27 47 3 22-25 3l-35 7q-23 33-28 12z"/>
+<path stroke-width="7" d="M318 71l16-3m-10-6 4 15m29-10h.1m12-11h.1"/>
+</g>
+<path fill="#ff592a" d="M149 57 124 25l18-10 14 39zm15-5 5-48 25 5-22 46z"/>
+</svg>

@@ -2,27 +2,34 @@
 
 :root {
   color-scheme: light;
-  --background: #fff7ec;
-  --surface: #fff7ec;
-  --text: #081028;
-  --muted: #3d4860;
+  --background: white;
+  --surface: #f5f5f7;
+  --text: #1d1d1f;
+  --muted: #626268;
   --accent: #f84010;
   --accent-hover: #e23508;
   --accent-cool: #225f66;
   --line: rgba(8, 16, 40, 0.18);
-  --brand-navy: #081028;
+  --brand-navy: #101e39;
   --brand-cream: #fff7ec;
   --brand-orange: #f84010;
-  --page-width: 1400px;
+  --page-width: 1160px;
   --page-gutter: clamp(20px, 5.5vw, 92px);
-  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
 
 body {
   margin: 0;
@@ -31,16 +38,23 @@ body {
   line-height: 1.6;
 }
 
-a { color: inherit; }
+a {
+  color: inherit;
+}
 
-img { max-width: 100%; }
+img {
+  max-width: 100%;
+}
 
 a:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 4px;
 }
 
-::selection { color: white; background: var(--accent); }
+::selection {
+  color: white;
+  background: var(--accent);
+}
 
 .skip-link {
   position: fixed;
@@ -54,7 +68,9 @@ a:focus-visible {
   text-decoration: none;
 }
 
-.skip-link:focus { transform: translateY(0); }
+.skip-link:focus {
+  transform: translateY(0);
+}
 
 .section-shell,
 .site-header__inner,

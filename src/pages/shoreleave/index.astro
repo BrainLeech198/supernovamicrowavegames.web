@@ -1,0 +1,304 @@
+---
+import ShoreleaveLayout from "../../layouts/ShoreleaveLayout.astro";
+import { shoreleavePath } from "../../utils/shoreleavePath";
+
+import { withBasePath } from "../../utils/sitePath";
+
+const studioWebsite = withBasePath("");
+const studioIssues = "https://github.com/BrainLeech198/supernovamicrowavegames.web/issues";
+const studioReleases = "https://github.com/BrainLeech198/supernovamicrowavegames.web/releases";
+const releaseAssets = `${studioReleases}/download/v0.1.0-alpha-2026w48a`;
+const releasePage = `${studioReleases}/tag/v0.1.0-alpha-2026w48a`;
+const eulaUrl = `${releaseAssets}/EULA.zh-CN.txt`;
+const licenseBundleUrl = `${releaseAssets}/Shoreleave-0.1.0-alpha-2026w48a-licenses.zip`;
+
+const downloads = [
+  {
+    platform: "Windows",
+    detail: "Windows 64 位安装包",
+    fileName: "Shoreleave-0.1.0-alpha-2026w48a-windows-setup.exe",
+  },
+  {
+    platform: "Android",
+    detail: "Android 测试安装包（APK）",
+    fileName: "Shoreleave-0.1.0-alpha-2026w48a-android-debug.apk",
+  },
+  {
+    platform: "macOS",
+    detail: "macOS 通用压缩包（ZIP）",
+    fileName: "Shoreleave-0.1.0-alpha-2026w48a-macos.zip",
+  },
+];
+
+const openings = [
+  {
+    title: "返乡",
+    description: "创业受挫后回到家乡岛。遗产是农场还是渔业，仍未决定。",
+  },
+  {
+    title: "漂流获救",
+    description: "海上漂流后被岛民救起，在小镇旧居住下。救助者与房屋设定仍在讨论。",
+  },
+  {
+    title: "岛上居民",
+    description: "玩家一直生活在岛上，从修整旧居开始。",
+  },
+];
+
+const islandSteps = [
+  {
+    title: "地图模板",
+    description: "固定海岸、城镇、道路和关键地点。",
+  },
+  {
+    title: "种子选择岛屿",
+    description: "根据输入种子，从地图模板中选择一座岛。",
+  },
+  {
+    title: "街区细节变化",
+    description: "种子会影响部分房屋和环境细节，不改变主要道路与关键地点。",
+  },
+];
+---
+
+<ShoreleaveLayout
+  title="Shoreleave｜上岸休假 — 游戏介绍与开发进度"
+  description="Shoreleave（上岸休假）是一款现代海岛背景的开放世界休闲游戏。当前版本包含主菜单和本地旅途准备界面，岛屿玩法仍在开发。"
+>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="wordmark" href="#top" aria-label="Shoreleave 上岸休假，回到首页">
+        <img
+          class="wordmark__mark"
+          src={shoreleavePath("game-logo.png")}
+          alt=""
+          aria-hidden="true"
+          width="42"
+          height="42"
+        />
+        <span class="wordmark__text">
+          <strong>上岸休假</strong>
+          <small>SHORELEAVE</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#island">海岛生活</a>
+        <a href="#progress">开发进度</a>
+        <a href="#download">下载</a>
+      </nav>
+      <a class="studio-link" href={studioWebsite} aria-label="访问超新星微波工作室官网">
+        <img src={`${studioWebsite}branding/supernova-microwave-mascot.svg`} alt="" width="44" height="44" />
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img
+        class="hero__image"
+        src={shoreleavePath("game-art/shoreleave.webp")}
+        alt="Shoreleave 的海岛日落概念图"
+        width="2560"
+        height="1440"
+        fetchpriority="high"
+      />
+      <div class="hero__content page-shell">
+        <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Shoreleave</p>
+        <h1 id="hero-title">上岸休假</h1>
+        <p class="hero__summary">一款现代海岛开放世界休闲游戏。<br />开发版仅开放主菜单和旅途准备，海岛玩法仍在开发中。</p>
+        <div id="download" class="hero__download">
+          <div class="hero__actions">
+            <div id="download-picker" hidden>
+              <div class="download-split">
+                <a class="button button--light download-split__action" id="download-link" aria-disabled="true">请选择平台</a>
+                <div class="download-split__choice">
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" />
+                  </svg>
+                  <select id="download-platform" aria-label="选择下载平台" aria-describedby="download-detail">
+                    <option value="" disabled>请选择平台</option>
+                    {downloads.map(({ platform, fileName, detail }) => (
+                      <option value={platform} data-href={`${releaseAssets}/${fileName}`} data-detail={detail}>{platform}</option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+            </div>
+            <ul class="download-fallback" id="download-fallback" aria-label="各平台测试包">
+              {downloads.map(({ platform, fileName }) => (
+                <li><a class="button button--light" href={`${releaseAssets}/${fileName}`}>下载 {platform} 版</a></li>
+              ))}
+            </ul>
+          </div>
+          <p class="download-detail" id="download-detail" aria-live="polite" hidden></p>
+        </div>
+      </div>
+      <p class="hero__caption">概念图，非实机画面</p>
+    </section>
+
+    <section class="island section-pad" id="island" aria-labelledby="island-title">
+      <div class="page-shell island__grid">
+        <div class="island__intro">
+          <p class="eyebrow eyebrow--dark">游戏构想</p>
+          <h2 id="island-title">现代海岛与小镇</h2>
+        </div>
+        <div class="island__copy">
+          <p>Shoreleave 计划以一座有多个县城和小镇的现代海岛为舞台。玩家会在其中一处小镇住下。</p>
+          <p>经营小店、修缮住处和探索岛屿，是目前考虑的生活玩法，尚未实现。</p>
+        </div>
+        <div class="island__note">
+          <span class="island__note-icon" aria-hidden="true">✳</span>
+          <p>地图模板保留海岸、聚落、主路与关键地点。</p>
+        </div>
+        <div class="island__note island__note--second">
+          <span class="island__note-icon" aria-hidden="true">⌂</span>
+          <p>种子会改变部分房屋和环境细节。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story section-pad" id="story" aria-labelledby="story-title">
+      <div class="page-shell">
+        <div class="section-heading">
+          <p class="eyebrow">故事构想</p>
+          <h2 id="story-title">三种开场设想</h2>
+          <p>目前考虑三种玩家背景：从城市返乡、在海上获救，或一直生活在岛上。</p>
+        </div>
+        <div class="story-list">
+          {openings.map((opening) => (
+            <article class="story-card">
+              <span class="story-card__ornament" aria-hidden="true"></span>
+              <h3>{opening.title}</h3>
+              <p>{opening.description}</p>
+            </article>
+          ))}
+        </div>
+        <p class="story__footnote">三种开场仍在构想中，人物、任务和关系尚未定稿。</p>
+      </div>
+    </section>
+
+    <section class="seed section-pad" id="seed" aria-labelledby="seed-title">
+      <div class="page-shell seed__layout">
+        <div class="seed__heading">
+          <p class="eyebrow">岛屿与种子 · 设计方向</p>
+          <h2 id="seed-title">同一座岛，不同的街景</h2>
+          <p>种子选择地图模板，并影响部分城镇细节；道路与关键地点保持固定。</p>
+          <span class="design-tag">仍在设计</span>
+        </div>
+        <div class="seed-flow">
+          {islandSteps.map((step) => (
+            <article class="seed-step">
+              <span class="seed-step__line" aria-hidden="true"></span>
+              <div>
+                <h3>{step.title}</h3>
+                <p>{step.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="progress section-pad" id="progress" aria-labelledby="progress-title">
+      <div class="page-shell progress__panel">
+        <div>
+          <p class="eyebrow eyebrow--dark">开发进度</p>
+          <h2 id="progress-title">当前版本</h2>
+        </div>
+        <div class="progress__details">
+          <article>
+            <span class="progress__label">可体验</span>
+            <p>主菜单、本地准备界面和基础启动流程。</p>
+          </article>
+          <article>
+            <span class="progress__label">尚未实现</span>
+            <p>正式存档、可玩岛屿、角色活动与生活玩法。</p>
+          </article>
+          <article>
+            <span class="progress__label">项目仓库</span>
+            <p><a href="https://github.com/BrainLeech198/supernovamicrowavegames.shoreleave" target="_blank" rel="noreferrer">GitHub 主仓库</a> · <a href="https://gitee.com/Mr_brainleech/SupernovaMicrowaveGames.Shoreleave" target="_blank" rel="noreferrer">Gitee 只读归档</a></p>
+            <p>两个仓库均为私有，需要已有访问权限。下载体验版无需仓库权限，请使用上方平台入口。</p>
+          </article>
+          <div class="progress__release">
+            <a href={releasePage}><span aria-hidden="true">▸</span> 版本说明</a>
+            <details class="download-notes">
+              <summary>安装与许可</summary>
+              <p>Android 测试包使用 debug 签名，macOS 测试包尚未公证。安装或启动时请留意系统提示。</p>
+              <a href={eulaUrl}>简体中文玩家许可</a>
+              <a href={licenseBundleUrl}>第三方许可文件合集</a>
+            </details>
+          </div>
+        </div>
+      </div>
+      <div class="page-shell gameplay" aria-labelledby="gameplay-title">
+        <h3 id="gameplay-title">当前开发版画面</h3>
+        <div class="gameplay__grid">
+          <figure>
+            <img src={shoreleavePath("game-art/shoreleave-main-menu.webp")} alt="海岛日落背景上的上岸休假游戏标题与菜单选项" width="1280" height="720" loading="lazy" decoding="async" />
+            <figcaption>主菜单</figcaption>
+          </figure>
+          <figure>
+            <img src={shoreleavePath("game-art/shoreleave-local-preparation.webp")} alt="本地旅途界面中的新建旅途入口和空列表" width="1280" height="720" loading="lazy" decoding="async" />
+            <figcaption>本地准备界面</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell site-footer__inner">
+      <div>
+        <strong class="footer-title">SHORELEAVE <span>上岸休假</span></strong>
+        <p>由 Supernova Microwave Games 开发。</p>
+      </div>
+      <nav aria-label="页脚链接">
+        <a href={studioIssues} target="_blank" rel="noreferrer">反馈与版权通知</a>
+        <a href={shoreleavePath("ASSET_LICENSES.md")}>版权与素材说明</a>
+      </nav>
+      <small>© 2026 Supernova Microwave Games. All rights reserved.</small>
+    </div>
+  </footer>
+</ShoreleaveLayout>
+
+<script>
+  function detectDownloadPlatform(): string {
+    const { userAgent, platform, maxTouchPoints } = navigator;
+    if (/iPhone|iPad|iPod|CrOS/i.test(userAgent) || (platform === "MacIntel" && maxTouchPoints > 1)) return "";
+    if (/Android/i.test(userAgent)) return "Android";
+    if (/Windows NT/i.test(userAgent)) return "Windows";
+    if (/Macintosh/i.test(userAgent) && maxTouchPoints < 2) return "macOS";
+    return "";
+  }
+
+  const picker = document.getElementById("download-picker");
+  const fallback = document.getElementById("download-fallback");
+  const platforms = document.querySelector<HTMLSelectElement>("#download-platform");
+  const link = document.querySelector<HTMLAnchorElement>("#download-link");
+  const detail = document.getElementById("download-detail");
+
+  function updateDownload(platforms: HTMLSelectElement, link: HTMLAnchorElement, detail: HTMLElement): void {
+    const option = platforms.selectedOptions[0];
+    const href = option?.dataset.href;
+    if (href) {
+      link.href = href;
+      link.removeAttribute("aria-disabled");
+      link.textContent = `下载 ${option.value} 版`;
+      detail.textContent = option.dataset.detail ?? "";
+    } else {
+      link.removeAttribute("href");
+      link.setAttribute("aria-disabled", "true");
+      link.textContent = "请选择平台";
+      detail.textContent = "没有适配当前设备的公开测试包，或无法识别设备。可手动选择平台。";
+    }
+  }
+
+  if (picker && fallback && platforms && link && detail) {
+    platforms.value = detectDownloadPlatform();
+    updateDownload(platforms, link, detail);
+    platforms.addEventListener("change", () => updateDownload(platforms, link, detail));
+    picker.hidden = false;
+    detail.hidden = false;
+    fallback.hidden = true;
+  }
+</script>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<title>雨夜的门外</title>
+<defs>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#101b30"/><stop offset="1" stop-color="#45627b"/></linearGradient>
+<linearGradient id="light" x2="0" y2="1"><stop stop-color="#ffbc70"/><stop offset="1" stop-color="#f9dca5" stop-opacity="0"/></linearGradient>
+<pattern id="rain" width="103" height="87" patternUnits="userSpaceOnUse" patternTransform="skewX(-18)"><path d="M5 5v36m37 17v18m20-70v50m18 11v9" stroke="#a0c4da" opacity=".32"/></pattern>
+<pattern id="city" width="47" height="31" patternUnits="userSpaceOnUse"><path fill="#6994ab" d="M3 4h11v13H3z"/><path fill="#efb679" d="M24 4h10v13H24z"/></pattern>
+</defs>
+<path fill="url(#wall)" d="M0 0h800v500H0z"/>
+<path fill="#0d192d" d="M0 143h105v65h63V97h94v214H0zm600 95h52V118h95v54h53v227H600z"/>
+<path fill="url(#city)" opacity=".48" d="M0 160h98v122H0zm173-42h80v145h-80zm494 24h70v160h-70z"/>
+<path fill="url(#rain)" d="M0 0h800v360H0z"/>
+<path fill="#111d30" d="M0 0h800v44H0zM0 296h800v79H0zM99 0h20v340H99zm581 0h20v340h-20zM224 0h365v368H224z"/>
+<path fill="#23354a" d="M241 44h332v319H241z"/>
+<path fill="#0b1222" d="M300 76h210v290H300z"/>
+<path fill="url(#light)" d="M315 91h180v272H315z"/>
+<path fill="#ffe0ad" d="M316 94h178v269H316z"/>
+<path fill="url(#light)" d="M316 363h178l131 137H120z"/>
+<path fill="#202b3a" d="M316 94l143 29v264l-143-24z"/>
+<path fill="none" stroke="#344253" stroke-width="4" d="M333 117l111 21v224l-111-16z"/>
+<circle fill="#f7bc7c" cx="431" cy="252" r="6"/>
+<path stroke="#ffcb89" stroke-width="4" d="M470 203l12-11m-11 22 18-3m-19 14 11 6"/>
+<path stroke="#0a1629" opacity=".6" d="M0 399h800M0 437h800M0 487h800M277 366 12 500m544-134 229 134"/>
+</svg>

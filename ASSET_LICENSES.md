@@ -13,6 +13,8 @@
 
 | 文件 | 内容 / 来源 | 许可范围 |
 |---|---|---|
+| `public/branding/supernova-microwave-*.svg` | 依据下列三款原图重绘的矢量标识 | © 2026 Supernova Microwave Games. All rights reserved. |
+| `public/vertex-world/rain.svg` | Vertex World 雨夜门廊插画 | © 2026 Supernova Microwave Games. All rights reserved. |
 | `public/branding/supernova-microwave-mascot.png` | 拿手柄的微波炉角色 Logo；OpenAI ImageGen，2026-11-21 生成 | © 2026 Supernova Microwave Games. All rights reserved. |
 | `public/branding/supernova-microwave-mascot-sprites.png` | 吉祥物动作精灵图 | © 2026 Supernova Microwave Games. All rights reserved. |
 | `public/branding/supernova-microwave-smg.png` | SMG 图形 Logo；OpenAI ImageGen，2026-11-21 生成 | © 2026 Supernova Microwave Games. All rights reserved. |
@@ -24,6 +26,7 @@
 
 - `public/game-art/shoreleave.webp` 是 Shoreleave 游戏画面，适用 Shoreleave 项目自身的许可与素材声明；不随官网 MIT 许可转授权。
 - `public/game-art/shoreleave-icon.png` 由 Shoreleave 项目图标 `asset/ui/icon/shoreleave-icon.png` 等比缩小得到，适用 Shoreleave 项目自身的许可与素材声明。
+- `public/shoreleave/` 下的 Shoreleave 子页面内容与素材适用该目录内的独立声明，见 [`public/shoreleave/ASSET_LICENSES.md`](public/shoreleave/ASSET_LICENSES.md)。
 - `src/data/siteContent.ts` 中的游戏名称、简介、作品数据及成员信息是本网站的项目内容，不属于 MIT 程序代码许可范围。
 - Astro 页面与组件中描述游戏、工作室品牌或作品世界的专属文案不属于 MIT 许可范围。页面结构、样式与交互实现代码仍按根目录 `LICENSE` 许可。
 - 远程 GitHub 头像未复制进本仓库；本仓库的许可不涵盖头像图像或其权利人内容。

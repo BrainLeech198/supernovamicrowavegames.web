@@ -1,0 +1,37 @@
+---
+import "../styles/shoreleave.css";
+import { shoreleavePath } from "../utils/shoreleavePath";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Shoreleave｜上岸休假",
+  description = "Shoreleave（上岸休假）是一款现代海岛背景的开放世界休闲游戏。当前版本包含主菜单和本地旅途准备界面，岛屿玩法仍在开发。",
+} = Astro.props;
+const socialImage = Astro.site
+  ? new URL(shoreleavePath("game-art/shoreleave.webp"), Astro.site).href
+  : shoreleavePath("game-art/shoreleave.webp");
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b3032" />
+    <meta name="description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImage} />
+    <link rel="icon" type="image/x-icon" href={shoreleavePath("favicon.ico")} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <slot />
+  </body>
+</html>

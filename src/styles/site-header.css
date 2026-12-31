@@ -1,73 +1,51 @@
-/* Site Header styles. */
-
 .site-header {
   position: sticky;
-  z-index: 20;
   top: 0;
-  background: rgba(255, 247, 236, 0.96);
-  border-bottom: 1px solid var(--line);
-  backdrop-filter: blur(12px);
+  z-index: 10;
+  background: #ffffffde;
+  backdrop-filter: saturate(180%) blur(22px);
+  box-shadow: 0 1px #0000000d;
 }
-
-.site-header__inner {
+.site-header__inner,
+.wordmark,
+.site-nav,
+.footer-wordmark,
+.site-footer__links {
   display: flex;
-  min-height: 78px;
   align-items: center;
+  gap: 10px;
+}
+.site-header__inner {
   justify-content: space-between;
-  gap: 24px;
+  height: 56px;
+  max-width: 1060px;
 }
-
-.wordmark {
-  display: inline-flex;
-  min-width: 0;
-  align-items: center;
-  gap: 11px;
+.wordmark,
+.footer-wordmark,
+.site-nav a,
+.site-footer a {
   text-decoration: none;
 }
-
-.wordmark__symbol {
-  display: block;
-  width: 58px;
-  height: 58px;
-  flex: none;
-  object-fit: contain;
+.wordmark__symbol,
+.footer-wordmark img {
+  width: 43px;
+  height: auto;
 }
-
-.wordmark__text { display: grid; line-height: 1.15; }
-
-.wordmark__text strong { font-size: clamp(18px, 1.9vw, 24px); font-weight: 900; letter-spacing: -0.035em; }
-
-.wordmark__text small { margin-top: 3px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
-
-.site-nav { display: flex; align-items: center; gap: clamp(22px, 3.2vw, 46px); }
-
-.site-nav a {
-  position: relative;
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  padding: 8px 0;
-  font-size: 16px;
-  font-weight: 800;
-  text-decoration: none;
-  transition: color 160ms ease;
+.wordmark__text {
+  font-size: 17px;
+  letter-spacing: -0.03em;
 }
-
-.site-nav a::after {
-  position: absolute;
-  right: 0;
-  bottom: 5px;
-  left: 0;
-  height: 3px;
-  background: var(--accent);
-  content: "";
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 160ms ease;
+.wordmark__text small,
+.footer-wordmark strong {
+  display: none;
 }
-
+.site-nav,
+.site-footer__links {
+  gap: clamp(18px, 3.5vw, 44px);
+  font-size: 14px;
+}
 .site-nav a:hover,
-.site-nav a:focus-visible { color: var(--accent-hover); }
-
-.site-nav a:hover::after,
-.site-nav a:focus-visible::after { transform: scaleX(1); }
+.site-footer a:hover,
+.member-list a:hover {
+  color: #0066cc;
+}

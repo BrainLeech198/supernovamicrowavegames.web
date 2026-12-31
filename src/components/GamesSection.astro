@@ -1,21 +1,15 @@
 ---
 import GameCard from "./GameCard.astro";
-import type { GameProject } from "../data/siteContent";
+import type { StudioProject } from "../data/siteContent";
 
 interface Props {
-  games: GameProject[];
+  projects: StudioProject[];
 }
 
-const { games } = Astro.props;
+const { projects } = Astro.props;
 ---
 
-<section class="games section-shell" id="games" aria-labelledby="games-title">
-  <div class="section-heading">
-    <h2 id="games-title">游戏作品</h2>
-    <span class="section-heading__rule" aria-hidden="true"></span>
-  </div>
-
-  <div class="game-list">
-    {games.map((game) => <GameCard game={game} />)}
-  </div>
+<section class="games" aria-labelledby="games-title">
+  <h2 id="games-title">其他项目</h2>
+  {projects.map((project) => <GameCard project={project} />)}
 </section>
